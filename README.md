@@ -4,11 +4,24 @@ A [T3 Code](https://github.com/pingdotgg/t3code) theme. Miami night, forensic la
 
 [View it on T3 Themes](https://t3themes.com/themes/dexter)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="screenshots/light.png">
+  <img alt="Dexter theme in T3 Code" src="screenshots/dark.png">
+</picture>
+
+<details>
+<summary>See both variants</summary>
+
+### Dark
+
 ![Dexter, dark](screenshots/dark.png)
 
-There is a light variant too.
+### Light
 
 ![Dexter, light](screenshots/light.png)
+
+</details>
 
 ## Install
 
