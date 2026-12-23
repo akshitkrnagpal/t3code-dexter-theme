@@ -31,3 +31,7 @@ The theme includes custom CSS, so it needs a T3 Code version that supports theme
 
 - `dexter.json`: colors, light variant and custom CSS
 - `dexter.png`: the spatter background
+
+## License
+
+[MIT](LICENSE)
